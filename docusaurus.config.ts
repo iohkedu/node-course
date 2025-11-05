@@ -3,7 +3,7 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
-  title: 'Node Workshop Course',
+  title: 'Node Operations Course',
   tagline: 'Basic up and running',
   favicon: 'img/work.ico',
   url: 'https://iohkedu.github.io/',
